@@ -28,8 +28,6 @@ app.use("/api/cart",cartRoutes)
 app.use("/api/order",orderRoutes)
 
 
-
-
 app.listen(port,()=>{
     console.log("Hello From Server")
     connectDb()
